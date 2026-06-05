@@ -1,3 +1,7 @@
+"""
+@Author: medovarsky.lubos@scheidt-bachmann.sk
+"""
+
 from .filestate import FILE_STATE, FileState
 from .logsearch import LogProcessor, STATE_FILE
 from .timepredict import ExecutionTimePredictor, ExecutionPredictionError

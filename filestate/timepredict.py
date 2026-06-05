@@ -1,3 +1,7 @@
+"""
+@Author: medovarsky.lubos@scheidt-bachmann.sk
+"""
+
 from datetime import datetime
 from sys import stdout, stderr
 import logging

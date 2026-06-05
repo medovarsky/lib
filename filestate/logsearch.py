@@ -1,3 +1,7 @@
+"""
+@Author: medovarsky.lubos@scheidt-bachmann.sk
+"""
+
 from sys import argv
 import os
 from json import loads, dumps

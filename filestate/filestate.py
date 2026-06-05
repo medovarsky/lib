@@ -1,3 +1,7 @@
+"""
+@Author: medovarsky.lubos@scheidt-bachmann.sk
+"""
+
 import os
 import logging
 import unittest
