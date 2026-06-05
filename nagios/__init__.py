@@ -14,10 +14,10 @@ class NagiosMetric(object):
     message: str
     metrics: dict
 
-    def __init__(self, return_code: int, message: str, metrics: dict):
-        self.return_code = return_code
-        self.message = message
-        self.metrics = metrics
+    def __init__(self, return_code: NagiosExitCode, message: str, metrics: dict = None):
+        self.return_code: NagiosExitCode = return_code
+        self.message: str = message
+        self.metrics: dict = metrics
 
     def __str__(self):
         s = self.message
