@@ -5,6 +5,7 @@ class NagiosExitCode(IntEnum):
     OK: int = 0
     WARNING: int = 1
     ERROR: int = 2
+    CRITICAL: int = 2
     UNKNOWN: int = 3
 
 
