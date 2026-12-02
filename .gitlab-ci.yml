@@ -1,5 +1,5 @@
 variables:
-  MODULE_NAME: "mpt-python-lib"
+  MODULE_NAME: "mpt_python_lib"
 
 stages:
   - lint

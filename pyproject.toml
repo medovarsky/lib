@@ -1,0 +1,30 @@
+[project]
+name = "mpt-python-lib"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Common Nagios definitions and other libraries for monitoring scripts"
+readme = "README.md"
+authors = [
+    {name = "Lubos Medovarsky"},
+    {email ="medovarsky.lubos@scheidt-bachmann.sk"}
+]
+keywords = ["centreon", "nagios"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+# license = "proprietary"
+maintainers = [
+]
+dependencies = [
+]
+
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [
+    "wheel",
+    "setuptools-scm[toml]>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nagios*", "filestate*"]
+exclude = ["test"]
