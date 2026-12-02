@@ -1,0 +1,46 @@
+variables:
+  MODULE_NAME: "mpt-python-lib"
+
+stages:
+  - lint
+  - build
+  - deploy
+
+lint:
+  stage: lint
+  image: python:3.11
+  tags:
+    -  global
+  script:
+    - pip install pylint
+    - pylint $MODULE_NAME/
+  allow_failure: true
+
+build:
+  stage: build
+  tags:
+    - global
+  image: python:3.11
+  script:
+    - pip install build
+    - python -m build
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 week
+  only:
+    - tags
+
+deploy:
+  stage: deploy
+  tags:
+    - global
+  image: python:3.11
+  dependencies:
+    - build
+  only:
+    - tags
+
+  script:
+    - pip install twine
+    - twine upload --repository-url ${CI_API_V4_URL}/projects/287/packages/pypi --username $TWINE_USERNAME --password $TWINE_PASSWORD dist/*
